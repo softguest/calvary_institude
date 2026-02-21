@@ -76,7 +76,7 @@ const TeamHero = () => {
           transition={{ duration: 0.6 }}
           className="inline-block text-accent font-semibold tracking-widest uppercase text-sm mb-4"
         >
-          About Us
+          About the Team
         </motion.span>
         
         <motion.h1
@@ -154,7 +154,7 @@ const TeamComponent = () => {
                   alt={item.title}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-black/30 opacity-0 hover:opacity-100 transition-opacity duration-300 p-4
+                <div className="absolute inset-0 bg-black/30 opacity-0 hover:opacity-100 transition-opacity duration-300 p-8
                  flex items-center justify-center 
                  rounded-md">
                   <div>
