@@ -27,18 +27,24 @@ const contactCards = [
     content: "Bamenda, Cameroon",
     subtext: "North West Region",
   },
-  {
-    icon: Phone,
-    title: "Call Us",
-    content: "+237 677 233 516",
-    subtext: "Mon – Fri, 8am – 2pm",
+    {
+    icon: CheckCircle,
+    title: "Mode of study",
+    content: "ONSITE/ONLINE",
+    subtext: "(morning and Afternoon shifts)",
   },
-  {
-    icon: Mail,
-    title: "Email Us",
-    content: "calvarybiblecollege_cameroon@yahoo.com",
-    subtext: "We respond within 24 hours",
-  },
+  // {
+  //   icon: Phone,
+  //   title: "Call Us",
+  //   content: "+237 677 233 516",
+  //   subtext: "Mon – Fri, 8am – 2pm",
+  // },
+  // {
+  //   icon: Mail,
+  //   title: "Email Us",
+  //   content: "calvarybiblecollege_cameroon@yahoo.com",
+  //   subtext: "We respond within 24 hours",
+  // },
   {
     icon: Clock,
     title: "Office Hours",

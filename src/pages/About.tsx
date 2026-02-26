@@ -210,6 +210,10 @@ const OurStory = () => {
                    Our three institutions work in harmony, united by one purpose: to develop disciplined, competent, and 
                    courageous leaders who will transform their communities and the world.
                  </p>
+
+                 <p className="text-lg md:text-xl text-foreground leading-relaxed font-medium">
+                   all trainings are AFFILIATED to government accredited programs and certificates are awarded by the university of Bamenda
+                 </p>
                </div>
             </div>
           </div>
